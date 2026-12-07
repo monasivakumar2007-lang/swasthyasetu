@@ -25,4 +25,6 @@ dist-ssr
 
 sih2026project-/
 .vite
+.vercel
 
+.env*
